@@ -27,7 +27,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm a fourth-year Ph.D. student in Climate and Space Sciences at the University of Michigan, working in computational atmospheric science at both weather and climate scale. 
+I'm a fifth-year Ph.D. student in Climate and Space Sciences at the University of Michigan, working in computational atmospheric science at both weather and climate scale. 
 
 ## research interests:
   * Intermediate-complexity test cases for Atmospheric General Circulation Models
