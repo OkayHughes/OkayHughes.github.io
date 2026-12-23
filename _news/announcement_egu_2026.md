@@ -6,6 +6,5 @@ inline: true
 related_posts: false
 ---
 
-I will be attending EGU 2026 in Vienna, Austria. If you're interested in my research,
-please shoot me an email and we can drink bad conference coffee together.
+I attended EGU 2026 in Vienna, Austria to present about my work on deep-atmosphere HOMME.
 

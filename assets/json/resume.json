@@ -1,6 +1,6 @@
 {
   "basics": {
-    "name": "Owen K.Hughes",
+    "name": "Owen K. Hughes",
     "label": "Atmospheric Scientist",
     "image": "",
     "email": "owhughes@umich.edu",
@@ -9,13 +9,21 @@
     "summary": "A computational atmospheric scientist working from weather to decadal timescales.",
     "location": {
       "address": "2455 Hayward St.",
-      "postalCode": "MI 48109",
+      "postalCode": "MI 48104",
       "city": "Ann Arbor",
       "countryCode": "US",
       "region": "Michigan"
     }
   },
   "work": [
+    {
+      "name": "Lawrence Livermore National Laboratory, Livermore, California",
+      "position": "Office of Science Graduate Student Research (SCGSR) Awardee",
+      "url": "https://science.osti.gov/wdts/scgsr",
+      "startDate": "2026-07-01",
+      "endDate": "2026-10-31",
+      "summary": "U.S. Department of Energy SCGSR research residency, mentored by Aaron Donahue."
+    },
     {
       "name": "NSF National Center for Atmospheric Research, Boulder, Colorado",
       "position": "Graduate Visitor Program",
@@ -27,10 +35,9 @@
     },
     {
       "name": "University of Michigan, Ann Arbor, Michigan",
-      "position": "Graduate Student Research Assistant,",
+      "position": "Graduate Student Research Assistant",
       "_url": "https://edec.ucar.edu/advanced-study-program/graduate-visitor-program",
-      "startDate": "2020-05-01",
-      "endDate": "2022-09-01",
+      "startDate": "2022-09-01",
       "summary": "Ph.D. work advised by Professor Christiane Jablonowski",
       "_highlights": ["asdf"]
     },
@@ -51,18 +58,41 @@
       "endDate": "2019-08-01",
       "summary": "Helped develop an interpretable machine learning model to learn Langevin-based models of neuronal dynamics.",
       "_highlights": ["asdf"]
+    },
+    {
+      "name": "University of Michigan, Ann Arbor, Michigan",
+      "position": "Undergraduate Research Assistant",
+      "startDate": "2017-09-01",
+      "endDate": "2018-12-31",
+      "summary": "Robotics Program research advised by Professor Ram Vasudevan, leading to work on real-time probabilistic pedestrian forecasting."
     }
   ],
   "volunteer": [
     {
       "organization": "2025 Dynamical Core Model Intercomparison Project (DCMIP)",
       "location": "Boulder, CO, USA",
-      "position": "Co-organizer",
+      "position": "Co-organizer, Lecturer, Mentor",
       "url": "https://sites.google.com/umich.edu/dcmip-2025",
       "startDate": "2025-06-02",
       "endDate": "2025-06-06",
-      "summary": "Helped organize the 2025 Dynamical Core Model Intercomparison Project (DCMIP) workshop.",
+      "summary": "Helped organize, lectured at, and mentored students in the DCMIP-2025 summer school on non-hydrostatic weather and climate models and machine learning emulators at NCAR.",
       "_highlights": [""]
+    },
+    {
+      "organization": "Department of Climate and Space Sciences and Engineering, University of Michigan",
+      "location": "Ann Arbor, MI, USA",
+      "position": "Curriculum Developer and Co-organizer",
+      "startDate": "2023-09-01",
+      "endDate": "2025-05-01",
+      "summary": "Developed the curriculum for and co-organized the departmental Social Justice Journal Club."
+    },
+    {
+      "organization": "Department of Mathematics, University of Michigan",
+      "location": "Ann Arbor, MI, USA",
+      "position": "Teaching Assistant",
+      "startDate": "2021-06-01",
+      "endDate": "2021-08-01",
+      "summary": "Teaching assistant for the Michigan Math and Science Scholars summer program."
     }
   ],
   "education": [
@@ -70,7 +100,7 @@
       "institution": "University of Michigan",
       "location": "Ann Arbor, MI, USA",
       "url": "https://www.clasp.engin.umich.edu/",
-      "area": "Atmospheric Science",
+      "area": "Climate Science",
       "studyType": "PhD",
       "startDate": "2022-09-01",
       "_endDate": "1905-01-01",
@@ -84,18 +114,45 @@
       "area": "Honors Mathematics",
       "studyType": "B.S.",
       "startDate": "2017-09-01",
-      "endDate": "2022-05-01",
+      "endDate": "2022-04-01",
       "score": "10",
-      "courses": ["Studied a combination of rigorous mathematical analysis and numerical methods."]
+      "courses": ["Concentration in applied and computational mathematics, combining rigorous mathematical analysis and numerical methods."]
     }
   ],
   "awards": [
+    {
+      "title": "Rackham Predoctoral Fellowship",
+      "date": "2026",
+      "awarder": "Rackham Graduate School, University of Michigan",
+      "summary": "Supports outstanding doctoral students in the final stages of their dissertation."
+    },
+    {
+      "title": "Office of Science Graduate Student Research (SCGSR) Award",
+      "date": "2026",
+      "awarder": "U.S. Department of Energy",
+      "url": "https://science.osti.gov/wdts/scgsr",
+      "summary": "Supports graduate students conducting part of their thesis research at a DOE national laboratory."
+    },
+    {
+      "title": "Graduate Visitor Program Fellowship",
+      "date": "2025",
+      "awarder": "NSF National Center for Atmospheric Research",
+      "url": "https://edec.ucar.edu/advanced-study-program/graduate-visitor-program",
+      "summary": "Funds graduate students to conduct research at NCAR (<5% acceptance rate)."
+    },
     {
       "title": "NSF Graduate Research Fellowship Honorable Mention",
       "date": "2022",
       "awarder": "National Science Foundation",
       "url": "https://www.nsfgrfp.org/",
       "summary": "The NSF GRFP recognizes and supports outstanding graduate students in NSF-supported STEM disciplines"
+    },
+    {
+      "title": "Undergraduate Research Program Fellowship",
+      "date": "2019",
+      "awarder": "Cold Spring Harbor Laboratory",
+      "url": "https://www.cshl.edu/education/undergraduate-research-program/",
+      "summary": "A competitive summer research program for undergraduates (<3% acceptance rate)."
     }
   ],
   "_certificates": [
@@ -143,6 +200,32 @@
     }
   ],
   "publications": [
+    {
+      "name": "A mountain-generated mesoscale test case from DCMIP-2025: gap flow and vortex shedding variants",
+      "publisher": "Geoscientific Model Development",
+      "releaseDate": "2026",
+      "url": "https://doi.org/10.5194/gmd-19-12089-2026",
+      "summary": "A mesoscale dynamical core test case from DCMIP-2025 featuring mountain-generated gap flow and vortex shedding.",
+      "authors": ["Timothy C. Andrews", "Christiane Jablonowski", "Owen K. Hughes", "Thomas M. Bendall"]
+    },
+    {
+      "name": "The Deep Atmosphere Extension of the Non-hydrostatic HOMME Dynamical Core",
+      "publisher": "Submitted to Geoscientific Model Development",
+      "summary": "A deep-atmosphere configuration of the non-hydrostatic HOMME dynamical core used in E3SM.",
+      "authors": ["Owen K. Hughes", "Oksana Guba", "Mark A. Taylor", "Christiane Jablonowski"]
+    },
+    {
+      "name": "Differentiable Atmospheric Dynamics in a quasi-Hamiltonian Spectral Element Dynamical Core",
+      "publisher": "Submitted to Journal of Computational and Applied Mathematics",
+      "summary": "A differentiable implementation of a quasi-Hamiltonian spectral element dynamical core.",
+      "authors": ["Owen K. Hughes", "Christiane Jablonowski"]
+    },
+    {
+      "name": "On the numerical representation of atmospheric Lamb waves in dynamical cores",
+      "publisher": "Submitted to Quarterly Journal of the Royal Meteorological Society",
+      "summary": "An examination of how atmospheric dynamical cores numerically represent Lamb waves.",
+      "authors": ["Timothy C. Andrews", "N. C. Forcone", "N. H. Androski", "Owen K. Hughes", "Christiane Jablonowski"]
+    },
     {
       "name": "Mountain-Induced Moist Baroclinic Wave Test Case for the Dynamical Cores of Atmospheric General Circulation Models",
       "publisher": "Geoscientific Model Development",

@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-During the summer of 2026 I will be visiting Lawrence Livermore National Laboratory to work with Aaron Donahue!
+During the summer of 2026 I visited Lawrence Livermore National Laboratory to work with Aaron Donahue!
